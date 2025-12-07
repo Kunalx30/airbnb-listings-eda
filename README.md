@@ -145,8 +145,8 @@ df['price per bed'] = df['price'] / df['beds']
 ```
 📁 Airbnb-EDA/
 │── 📄 README.md
-│── 📄 Airbnb.ipynb
-│── 📄 Airbnb_dataset.csv
+│── 📄 Airbnb_project.ipynb
+│── 📄 EDA_datasets.csv
 ```
 
 ---
